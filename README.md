@@ -1,5 +1,7 @@
 # Secure Boot "Invalid Signature" after a Windows update (2026) — Diagnosis & Fix
 
+🌐 **Languages:** **English (you are here)** · [Português](README.pt-br.md)
+
 > How to fix the red **"Secure Boot Violation — Invalid signature detected. Check Secure Boot Policy in Setup"** screen that appears when you turn Secure Boot on, caused by Microsoft rolling the Secure Boot certificates from 2011 to 2023.
 >
 > Real case: **BIOSTAR** board (UEFI-only, no CSM), **Ryzen 5 5600**, **RTX 5060 8GB**, Windows 11. The fix was needed because **Battlefield 6** requires Secure Boot + TPM 2.0 to be enabled.
@@ -200,5 +202,9 @@ Both should return **`True`**. ✅
 - Microsoft — *Secure Boot troubleshooting guide* (use of `SecureBootRecovery.efi`)
 
 ---
+
+## 🤖 Credits
+
+The entire **diagnosis, documentation, PowerShell scripts and diagrams** in this repository were built in conversation with **Claude (Anthropic)** — from reasoning about the 2011→2023 certificate roll, to the final USB-stick fix, the bilingual translation and the GitHub publishing. 🙌
 
 *Documented after a real case solved on 2026-12-10. Ready-made scripts in [`scripts/`](scripts/).*
